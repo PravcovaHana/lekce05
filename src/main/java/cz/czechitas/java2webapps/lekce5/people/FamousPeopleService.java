@@ -40,4 +40,8 @@ public class FamousPeopleService {
     public void deleteById(int id) {
         people.remove(id);
     }
+
+    public void edit(int id, Person person) {
+        people.set(id, person);
+    }
 }
